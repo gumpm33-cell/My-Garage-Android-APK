@@ -27,7 +27,7 @@ jobs:
 
       - name: Extract Android project ZIP
         run: |
-          ZIP_FILE=$(find . -type f -iname 'My-Garage-Android-Updated-7-Save-Delete-Gas-Graph.zip' -print -quit)
+          ZIP_FILE=$(find . -type f -iname 'My-Garage-Android-Updated-8-Date-Fix.zip' -print -quit)
 
           if [ -z "$ZIP_FILE" ]; then
             echo "ERROR: Android project ZIP was not found."
